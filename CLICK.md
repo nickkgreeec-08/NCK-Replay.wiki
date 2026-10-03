@@ -10,5 +10,5 @@ The first argument is common to all OpCodes and is there for when it will run.
 The second argument decides what mouse button will be clicked, theres these currently available:
 * LEFT
 * RIGHT
-* MIDDLE
+* MIDDLE  
 Anything else will lead to a crash.
