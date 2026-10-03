@@ -26,4 +26,4 @@ KEY 3 CTRL+C
 
 At **3 seconds**, NRS will press `CTRL+C`.
 
-> **NOTE:** If you encounter an error with a key or keybind that should be valid, feel free to [[open an issue](https://github.com/nickkgreeec-08/NCK-Replay/issues)](https://github.com/nickkgreeec-08/NCK-Replay/issues). **Make sure you're using the latest version of NRS first!**
+> **NOTE:** If you encounter an error with a key or keybind that should be valid, feel free to [open an issue](https://github.com/nickkgreeec-08/NCK-Replay/issues). **Make sure you're using the latest version of NRS first!**
