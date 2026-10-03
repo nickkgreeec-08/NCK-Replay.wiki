@@ -13,4 +13,4 @@ At the Start of your macro a stopwatch silently starts at 0, so lets say our mac
 ```
 MOV 1 50 50 0.5
 ```
-Once that stopwatch reaches 1 second MOV will trigger.
+Once that stopwatch reaches 1 second MOV will trigger, and move the cursor to (50, 50).
