@@ -11,4 +11,4 @@ Some examples are:
 * CTRL+C
 * CTRL+V  
 
-If you get an error from something that should be valid, feel free to file an issue (Make sure you're using the latest version of NRS)
+If you get an error from something that should be valid, feel free to file an issue **(Make sure you're using the latest version of NRS)**
