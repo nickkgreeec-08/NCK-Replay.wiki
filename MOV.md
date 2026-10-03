@@ -1,10 +1,28 @@
-MOV is one of the most used OpCodes in NRS.
-MOV, (as the name implies) moves the cursor to specified coordinates on the screen in a specific duration
+# MOV
 
-It's pretty simple, the syntax looks like this:
-```NCK Replay System
+`MOV` is one of the most commonly used OpCodes in NRS. As the name implies, `MOV` moves the cursor to specified screen coordinates over a specified duration.
+
+The syntax is:
+
+```text
 MOV 0 50 50 0.5
 ```
-In the example above the MOV OpCode starts at 0 seconds (first Argument) which is common to every OpCode currently in NRS.  
-Then the next two numbers hint at where the cursor will move (In the example it moves to 50 50, which is in the upper left corner)  
-And the last number specifies how long it will take for it to move.
+
+In this example, the `MOV` OpCode starts at **0 seconds**, which is common to every OpCode currently supported by NRS.
+
+The next two arguments specify the cursor's destination coordinates:
+
+* `50` → X coordinate
+* `50` → Y coordinate
+
+The final argument specifies how long the movement should take, in seconds.
+
+So:
+
+```text
+MOV 0 50 50 0.5
+```
+
+means:
+
+> At `0` seconds, move the cursor to `(50, 50)` over `0.5` seconds.
